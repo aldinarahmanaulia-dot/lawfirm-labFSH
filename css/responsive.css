@@ -1,0 +1,981 @@
+/* ==========================================
+   RESPONSIVE - MONITOR BESAR (1600px+)
+========================================== */
+
+@media (min-width:1600px){
+
+.hero,
+.about,
+.navbar{
+    max-width:1400px;
+}
+
+.hero-left h1{
+    font-size:70px;
+}
+
+.circle{
+    width:500px;
+    height:500px;
+}
+
+.about-card h2{
+    font-size:55px;
+}
+
+.about-card p{
+    font-size:20px;
+}
+
+}
+
+/* ==========================================
+        LAPTOP (1200px)
+========================================== */
+
+@media (max-width:1200px){
+
+.hero{
+    gap:40px;
+}
+
+.hero-left h1{
+    font-size:48px;
+}
+
+.circle{
+    width:360px;
+    height:360px;
+}
+
+.about-card h2{
+    font-size:38px;
+}
+
+}
+
+/* ==========================================
+        TABLET LANDSCAPE
+========================================== */
+
+@media (max-width:992px){
+
+.hero{
+
+    grid-template-columns:1fr;
+
+    text-align:center;
+
+}
+
+.hero-button{
+
+    justify-content:center;
+
+}
+
+.hero-right{
+
+    order:-1;
+
+}
+
+.circle{
+
+    width:320px;
+
+    height:320px;
+
+}
+
+.about-card{
+
+    padding:40px;
+
+}
+
+.about-card h2{
+
+    font-size:34px;
+
+}
+
+.about-card p{
+
+    font-size:16px;
+
+}
+
+.nav-links{
+
+    gap:25px;
+
+}
+
+}
+
+/* ==========================================
+        TABLET
+========================================== */
+
+@media (max-width:768px){
+
+.navbar{
+
+    height:75px;
+
+}
+
+.logo h2{
+
+    font-size:25px;
+
+}
+
+.logo span{
+
+    font-size:13px;
+
+}
+
+/* menu */
+
+.nav-links{
+
+    position:fixed;
+
+    top:75px;
+
+    left:-100%;
+
+    width:100%;
+
+    background:white;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:30px;
+
+    padding:35px 0;
+
+    transition:.4s;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+}
+
+.nav-links.active{
+
+    left:0;
+
+}
+
+.btn-nav{
+
+    display:none;
+
+}
+
+.hamburger{
+
+    display:flex;
+
+}
+
+.hero{
+
+    padding:60px 0;
+
+}
+
+.hero-left h1{
+
+    font-size:40px;
+
+}
+
+.circle{
+
+    width:280px;
+
+    height:280px;
+
+}
+
+.hero-button{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+.btn-primary,
+
+.btn-secondary{
+
+    width:220px;
+
+    text-align:center;
+
+}
+
+.about-card{
+
+    padding:30px;
+
+}
+
+.about-card h2{
+
+    font-size:30px;
+
+}
+
+.about-card p{
+
+    font-size:15px;
+
+    line-height:1.8;
+
+}
+
+blockquote{
+
+    font-size:16px;
+
+}
+
+}
+
+/* ==========================================
+        MOBILE BESAR
+========================================== */
+
+@media (max-width:480px){
+
+.navbar{
+
+    width:92%;
+
+}
+
+.hero{
+
+    width:92%;
+
+}
+
+.about{
+
+    width:92%;
+
+}
+
+.hero-left h1{
+
+    font-size:32px;
+
+    line-height:1.4;
+
+}
+
+.circle{
+
+    width:240px;
+
+    height:240px;
+
+    border-width:5px;
+
+}
+
+.about-card{
+
+    padding:25px;
+
+}
+
+.about-card h2{
+
+    font-size:26px;
+
+}
+
+.about-card p{
+
+    font-size:14px;
+
+}
+
+blockquote{
+
+    font-size:15px;
+
+    padding-left:15px;
+
+}
+
+}
+
+/* ==========================================
+        MOBILE 390px
+========================================== */
+
+@media (max-width:390px){
+
+.hero-left h1{
+
+    font-size:28px;
+
+}
+
+.circle{
+
+    width:210px;
+
+    height:210px;
+
+}
+
+.btn-primary,
+
+.btn-secondary{
+
+    width:100%;
+
+}
+
+.hero-button{
+
+    width:100%;
+
+}
+
+.about-card{
+
+    padding:20px;
+
+}
+
+.about-card h2{
+
+    font-size:22px;
+
+}
+
+}
+
+/* ==========================================
+        MOBILE KECIL
+========================================== */
+
+@media (max-width:320px){
+
+.logo h2{
+
+    font-size:20px;
+
+}
+
+.logo span{
+
+    font-size:11px;
+
+}
+
+.hero-left h1{
+
+    font-size:24px;
+
+}
+
+.circle{
+
+    width:180px;
+
+    height:180px;
+
+}
+
+.about-card h2{
+
+    font-size:20px;
+
+}
+
+.about-card p{
+
+    font-size:13px;
+
+}
+
+blockquote{
+
+    font-size:14px;
+
+}
+
+}
+/* ==========================================
+        RESPONSIVE WHY & HISTORY
+========================================== */
+
+@media (max-width:992px){
+
+.why-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.history-card{
+
+    padding:40px;
+
+}
+
+.visi,
+.misi{
+
+    grid-template-columns:1fr;
+
+    gap:15px;
+
+}
+
+.visi h3,
+.misi h3{
+
+    font-size:36px;
+
+}
+
+.history-card h2{
+
+    font-size:38px;
+
+}
+
+.practice-title h2{
+
+    font-size:34px;
+
+}
+
+}
+
+@media (max-width:768px){
+
+.why h2{
+
+    font-size:34px;
+
+}
+
+.why-subtitle{
+
+    font-size:16px;
+
+}
+
+.why-card{
+
+    padding:30px 25px;
+
+}
+
+.why-icon{
+
+    width:80px;
+    height:80px;
+
+}
+
+.why-icon i{
+
+    font-size:40px;
+
+}
+
+.history-card{
+
+    padding:30px;
+
+}
+
+.history-card h2{
+
+    font-size:30px;
+
+}
+
+.history-card p{
+
+    font-size:15px;
+
+}
+
+.visi h3,
+.misi h3{
+
+    font-size:28px;
+
+}
+
+.misi li{
+
+    font-size:15px;
+
+}
+
+.practice-title h2{
+
+    font-size:28px;
+
+    padding:18px;
+
+}
+
+}
+
+@media (max-width:480px){
+
+.why{
+
+    margin:60px auto;
+
+}
+
+.why h2{
+
+    font-size:28px;
+
+}
+
+.why-subtitle{
+
+    font-size:14px;
+
+}
+
+.history-card{
+
+    border-radius:20px;
+
+    padding:25px;
+
+}
+
+.history-card h2{
+
+    font-size:26px;
+
+}
+
+.visi h3,
+.misi h3{
+
+    font-size:24px;
+
+}
+
+.practice-title h2{
+
+    font-size:24px;
+
+    border-radius:18px;
+
+}
+
+}
+/* ==========================================
+        PRACTICE RESPONSIVE
+========================================== */
+
+@media(max-width:992px){
+
+.practice-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.practice-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+.practice-card{
+
+    padding:30px;
+
+}
+
+.practice-card h3{
+
+    font-size:22px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.practice{
+
+    width:92%;
+
+}
+
+.practice-card{
+
+    border-radius:20px;
+
+    padding:25px;
+
+}
+
+.practice-icon{
+
+    width:70px;
+    height:70px;
+
+}
+
+.practice-icon i{
+
+    font-size:30px;
+
+}
+
+.practice-card h3{
+
+    font-size:20px;
+
+}
+
+.practice-card p{
+
+    font-size:14px;
+
+}
+
+}
+/* ======================================================
+            PRACTICE DETAIL RESPONSIVE
+====================================================== */
+
+@media (max-width:992px){
+
+.practice-detail-grid{
+
+    grid-template-columns:1fr;
+
+    gap:50px;
+
+}
+
+.senior{
+
+    grid-template-columns:repeat(2,220px);
+
+}
+
+.associate{
+
+    grid-template-columns:repeat(2,220px);
+
+}
+
+}
+
+/* ======================================================
+                    TABLET
+====================================================== */
+
+@media (max-width:768px){
+
+.practice-detail-card img{
+
+    width:120px;
+    height:120px;
+
+}
+
+.practice-detail-card h3{
+
+    font-size:20px;
+
+}
+
+.practice-detail-card p{
+
+    font-size:15px;
+
+}
+
+.team h2{
+
+    font-size:32px;
+
+}
+
+.senior,
+.associate{
+
+    grid-template-columns:1fr;
+
+}
+
+.team-card img{
+
+    width:150px;
+    height:150px;
+
+}
+
+.team-card h3{
+
+    font-size:22px;
+
+}
+
+}
+
+/* ======================================================
+                    MOBILE
+====================================================== */
+
+@media (max-width:480px){
+
+.practice-detail{
+
+    width:92%;
+
+}
+
+.practice-detail-grid{
+
+    gap:40px;
+
+}
+
+.practice-detail-card img{
+
+    width:100px;
+    height:100px;
+
+}
+
+.practice-detail-card h3{
+
+    font-size:18px;
+
+}
+
+.practice-detail-card p{
+
+    font-size:14px;
+
+    line-height:1.7;
+
+}
+
+.team{
+
+    width:92%;
+
+}
+
+.team h2{
+
+    font-size:28px;
+
+}
+
+.team-card img{
+
+    width:130px;
+    height:130px;
+
+}
+
+.team-card h3{
+
+    font-size:18px;
+
+}
+
+}
+/* ======================================================
+            CONTACT RESPONSIVE
+====================================================== */
+
+@media(max-width:992px){
+
+.contact-label{
+
+    display:none;
+
+}
+
+.contact-content{
+
+    padding-left:0;
+
+}
+
+.contact-top{
+
+    grid-template-columns:1fr;
+
+}
+
+.contact-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.contact-header h2{
+
+    font-size:22px;
+
+}
+
+.contact-box{
+
+    border-radius:18px;
+
+    justify-content:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.contact-box span{
+
+    font-size:18px;
+
+}
+
+.office h3{
+
+    font-size:24px;
+
+}
+
+.office p{
+
+    font-size:16px;
+
+}
+
+.branch-item{
+
+    font-size:16px;
+
+}
+
+.footer-text h3{
+
+    font-size:18px;
+
+}
+
+.footer-text p{
+
+    font-size:15px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.contact-wrapper{
+
+    width:92%;
+
+}
+
+.contact-section{
+
+    padding:60px 0 40px;
+
+}
+
+.contact-header h2{
+
+    font-size:18px;
+
+    line-height:1.7;
+
+}
+
+.contact-box{
+
+    padding:18px;
+
+}
+
+.contact-box i{
+
+    font-size:24px;
+
+}
+
+.contact-box span{
+
+    font-size:16px;
+
+}
+
+.office p{
+
+    font-size:15px;
+
+}
+
+.branch-item{
+
+    font-size:15px;
+
+}
+
+.footer-text h3{
+
+    font-size:16px;
+
+}
+
+.footer-text p{
+
+    font-size:14px;
+
+}
+
+}
+@media(max-width:768px){
+
+    .contact-label{
+
+        display:none;
+
+    }
+
+}
